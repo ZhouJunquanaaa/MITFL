@@ -1,0 +1,39 @@
+MIT No Huawei License (MIT-NH)
+
+Copyright (c) <year> <copyright holders>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+2. Exclusion of Huawei:
+   Notwithstanding anything to the contrary in this License, no rights or
+   permissions under this License are granted to:
+   (a) Huawei Technologies Co., Ltd. ("Huawei"), Huawei Investment & Holding Co.,
+       Ltd., or any of their parents, subsidiaries, affiliates, or controlled
+       entities;
+   (b) any person or entity acting on behalf of, or under the direction of,
+       Huawei for the benefit of Huawei; or
+   (c) any use, integration, bundling, distribution, or deployment of the
+       Software (or any derivative work thereof) in or with any product,
+       service, hardware, software, or system developed, manufactured,
+       distributed, or operated by or for Huawei.
+
+   Any such use, copying, modification, distribution, or other exploitation by
+   or for the excluded entities or products described above is strictly
+   prohibited without separate, explicit written authorization from the
+   copyright holder(s).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
