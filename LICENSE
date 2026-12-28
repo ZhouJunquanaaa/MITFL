@@ -1,4 +1,4 @@
-MIT No Huawei License (MIT-NH)
+MIT Fair Labor License (MIT-FL)
 
 Copyright (c) <year> <copyright holders>
 
@@ -9,26 +9,117 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
-1. The above copyright notice and this permission notice shall be included in all
-   copies or substantial portions of the Software.
+1. Notice Preservation:
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
 
-2. Exclusion of Huawei:
-   Notwithstanding anything to the contrary in this License, no rights or
-   permissions under this License are granted to:
-   (a) Huawei Technologies Co., Ltd. ("Huawei"), Huawei Investment & Holding Co.,
-       Ltd., or any of their parents, subsidiaries, affiliates, or controlled
-       entities;
-   (b) any person or entity acting on behalf of, or under the direction of,
-       Huawei for the benefit of Huawei; or
-   (c) any use, integration, bundling, distribution, or deployment of the
-       Software (or any derivative work thereof) in or with any product,
-       service, hardware, software, or system developed, manufactured,
-       distributed, or operated by or for Huawei.
+2. Labor Rights & Fair Employment Compliance (Automatic Exclusion Based on
+   Formal Legal Instruments):
+   All rights and permissions under this License are strictly conditioned upon
+   compliance with applicable labor, employment, social security, and workplace
+   safety laws and regulations, as well as internationally recognized labor
+   standards (including the core conventions of the International Labour
+   Organization). Notwithstanding anything to the contrary in this License, no
+   rights or permissions are granted to any enterprise, employer, or
+   organization (an "Ineligible Entity") that engages in, mandates, facilitates,
+   or systemically tolerates any of the following practices:
+   (a) excessive working hours or overwork, including violating statutory
+       working-hour limits, imposing forced or de facto mandatory excessive
+       overtime (such as "996" or similar work schedules), or failing to pay
+       legally required wages, overtime compensation, or statutory benefits and
+       social insurance in full and on time;
+   (b) unlawfully depriving or obstructing employees' statutory rights to rest
+       days, paid annual leave, sick leave, maternity/paternity leave, or other
+       legally mandated time off;
+   (c) mistreatment or unlawful exploitation of workers, including forced or
+       compulsory labor, child labor, abusive or coercive management practices,
+       unlawful dismissal without statutory compensation, abusive enforcement
+       of non-compete restrictions against ordinary employees, or retaliation
+       against employees who assert their legal labor rights; or
+   (d) seriously violating occupational health and safety laws, failing to
+       fulfill statutory work-injury liabilities, or knowingly exposing workers
+       to hazardous conditions without legally required protections.
 
-   Any such use, copying, modification, distribution, or other exploitation by
-   or for the excluded entities or products described above is strictly
-   prohibited without separate, explicit written authorization from the
-   copyright holder(s).
+   Automatic Inclusion Triggered by Formal Legal Instruments:
+   Any enterprise, employer, or organization (together with its subsidiaries,
+   controlled entities, and any parent or affiliate exercising control over its
+   employment practices) shall automatically and immediately become an
+   Ineligible Entity—without requiring separate listing in any schedule or
+   reference to any third-party website—if any formal legal instrument issued
+   by a competent judicial, arbitral, administrative, or regulatory authority
+   establishes, finds, or holds it liable for any violation or practice
+   described in Sections 2(a) through 2(d). For purposes of this License,
+   "formal legal instruments" include, without limitation:
+   (i) effective court judgments, rulings, or judicially confirmed mediation
+       statements (including those published on China Judgements Online or any
+       other official judicial publication platform) in which the entity is
+       adjudged the losing or liable party;
+   (ii) effective labor or employment arbitration awards in which the entity is
+        adjudged the losing or liable party;
+   (iii) effective administrative penalty decisions, labor inspection
+         rectification or enforcement orders, or workplace safety enforcement
+         decisions; and
+   (iv) official public notices or blacklists of labor law violations, wage
+        arrears, or occupational safety violations published by governmental or
+        judicial authorities.
+
+   The foregoing formal legal instruments are sufficient, though not the sole
+   means, to establish status as an Ineligible Entity.
+
+3. Scope of Prohibition, Anti-Circumvention, and Automatic Termination:
+   (a) The exclusion in Section 2 also strictly prohibits:
+       (i) any individual, contractor, outsourcer, vendor, or entity acting on
+           behalf of, or under the direction of, an Ineligible Entity for its
+           benefit; and
+       (ii) any use, integration, bundling, distribution, sublicensing, or
+            deployment of the Software (or any derivative work thereof) in or
+            with any product, service, hardware, software, or system developed,
+            manufactured, distributed, or operated by or for an Ineligible
+            Entity.
+   (b) No licensee may sublicense or grant permissions under this License to any
+       Ineligible Entity.
+   (c) All rights granted to a licensee under this License shall automatically
+       and immediately terminate if the licensee becomes an Ineligible Entity or
+       violates Sections 2 or 3.
+   (d) Any unauthorized use, copying, modification, distribution, or other
+       exploitation prohibited by this License constitutes copyright
+       infringement unless separate, explicit written authorization is obtained
+       from the copyright holder(s).
+
+4. Reinstatement of Eligibility (Three-Year Compliance Period):
+   An enterprise, employer, or organization that has become an Ineligible Entity
+   under Section 2 may regain eligibility to obtain and exercise rights under
+   this License only if all of the following conditions are satisfied:
+   (a) at least three (3) consecutive years (36 months) have elapsed since the
+       latest effective date (or, if later, the date of full performance and
+       remediation of all obligations imposed therein) of any formal legal
+       instrument under Section 2—including any judgment published on China
+       Judgements Online or other official court platform in which the entity
+       was the losing or liable party, any labor or employment arbitration
+       award in which the entity was the losing or liable party, or any
+       administrative penalty or official violation notice;
+   (b) throughout that entire three-year period, the entity (and its
+       subsidiaries, controlled entities, and controlling affiliates) has
+       continuously complied with Section 2 and has incurred no new adverse
+       court judgment, labor arbitration loss, administrative penalty, or
+       official violation notice involving any practice described in Sections
+       2(a) through 2(d); and
+   (c) the entity has fully satisfied all monetary awards, severance or
+       overtime payments, social insurance contributions, fines, and
+       rectification requirements arising from all prior formal legal
+       instruments.
+
+   Reinstatement under this Section applies prospectively only and does not
+   waive, excuse, or retroactively authorize any unlicensed use or infringement
+   committed during the period of ineligibility. If a reinstated entity
+   subsequently incurs any new violation or adverse formal legal instrument
+   under Section 2, its rights under this License shall again automatically and
+   immediately terminate, and a new three-year compliance period shall apply.
+
+5. Severability:
+   If any provision of this License is held invalid or unenforceable in any
+   jurisdiction, the remaining provisions shall remain in full force and effect
+   to the maximum extent permitted by law.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
